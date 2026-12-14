@@ -32,4 +32,5 @@ See the [Setup](learners/setup.md) page for details.
 
 :::
 
-The source code for the lesson is archived on Zenodo and is citable from the following DOI: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17537698.svg){alt="Zenodo DOI badge for 10.5281/zenodo.17537698"}](https://doi.org/10.5281/zenodo.17537698)
+The source code for the lesson is archived on Zenodo and is citable from the following DOI: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17537698.svg){alt="Zenodo DOI badge for 10.5281/zenodo.17537698"}](https://doi.org/10.5281/zenodo.17537698).
+This lesson has been published in the Journal of Open Source Education (JOSE) as [![DOI](https://jose.theoj.org/papers/10.21105/jose.00378/status.svg){alt="Journal of Open Source Education DOI badge for 10.21105/jose.00378"}](https://doi.org/10.21105/jose.00378).
