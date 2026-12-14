@@ -14,3 +14,20 @@ abstract: >-
   Provide an introduction to creating multi-platform fully reproducible
   hardware accelerated and machine learning environments using Pixi.
 license: CC-BY-4.0
+references:
+  - type: article
+    authors:
+    - family-names: "Feickert"
+      given-names: "Matthew"
+      orcid: "https://orcid.org/0000-0003-4124-7862"
+      affiliation: "University of Wisconsin–Madison"
+    title: "Reproducible Machine Learning Workflows for Scientists: A short course in best practices"
+    doi: 10.21105/jose.00378
+    url: "https://doi.org/10.21105/jose.00378"
+    year: 2026
+    publisher:
+      name: "The Open Journal"
+    volume: 9
+    number: 106
+    pages: 378
+    journal: Journal of Open Source Education

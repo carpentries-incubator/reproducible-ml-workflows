@@ -1,5 +1,6 @@
 # Reproducible Machine Learning Workflows for Scientists
 
+[![DOI](https://jose.theoj.org/papers/10.21105/jose.00378/status.svg)](https://doi.org/10.21105/jose.00378)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.17537698.svg)](https://doi.org/10.5281/zenodo.17537698)
 
 This repository contains a Carpentries format lesson covering technologies and best practices for reproducible machine learning workflows.
@@ -32,7 +33,7 @@ See the [Teaching section of The Carpentries Workbench FAQ](https://carpentries.
 
 ### Citing the lesson
 
-If you use or adapt the lesson, please cite it using the information in [`CITATION.cff`](https://github.com/carpentries-incubator/reproducible-ml-workflows/blob/main/CITATION.cff) or the [Zenodo DOI](https://doi.org/10.5281/zenodo.17537698).
+If you use or adapt the lesson, please cite it using the information in [`CITATION.cff`](https://github.com/carpentries-incubator/reproducible-ml-workflows/blob/main/CITATION.cff), which includes the Journal of Open Source Education (JOSE) DOI [![DOI](https://jose.theoj.org/papers/10.21105/jose.00378/status.svg)](https://doi.org/10.21105/jose.00378) and the [Zenodo DOI](https://doi.org/10.5281/zenodo.17537698).
 
 ## Getting help
 
